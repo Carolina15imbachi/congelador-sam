@@ -1,0 +1,46 @@
+{
+  "equilibrio_derivada_max": 1.3010426069826053e-18,
+  "equilibrio_desvio_max_1h": 0.0,
+  "calentamiento_Ta_12h": -5.215570552976719,
+  "calentamiento_Tp_12h": -11.334237819431285,
+  "Ta_1h_vs_qc": {
+    "50.0": -25.787445169885597,
+    "100.0": -32.22248144996961,
+    "250.0": -51.5275902902213
+  },
+  "puerta_lazo_abierto_dTa_fin_apertura": 4.5329522078409,
+  "puerta_lazo_abierto_dTp_3h": 0.1626558047101092,
+  "rk4_dt1_vs_exacta_max": 8.000711204658728e-12,
+  "rk4_dt1_vs_dt05_max_lazo_abierto": 1.3642420526593924e-12,
+  "euler_dt1_vs_exacta_max": 0.005709843005220705,
+  "termostato_dt1_vs_dt05": {
+    "Ta": 2.0095235694162064,
+    "Tp": 0.005552429535665482,
+    "Tw": 0.02238317313889837
+  },
+  "termostato_ciclo_trabajo": 0.17565378384633187,
+  "termostato_Ta_min_max": [
+    -26.01723319274473,
+    -23.995314186897996
+  ],
+  "termostato_Tp_min_max": [
+    -25.0,
+    -24.942684063614873
+  ],
+  "constantes_tiempo_s_puerta0": [
+    482.9177326004311,
+    8165.6430076585375,
+    118255.5843374605
+  ],
+  "constantes_tiempo_s_puerta1": [
+    252.42004164416767,
+    4991.035542881727,
+    25216.304387235476
+  ],
+  "puerta_manual_Ta_max": -20.86520269491449,
+  "puerta_manual_Tp_cambio_max": 0.017301930414035382,
+  "falla_Ta_max": -17.297230176797942,
+  "falla_Tp_max": -23.277088834471538,
+  "falla_t_pico_Ta_h": 6.0,
+  "falla_t_pico_Tp_h": 6.0472222222222225
+}

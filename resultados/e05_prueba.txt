@@ -1,0 +1,34 @@
+== prueba ==
+nominal       rtd      estable      sesgo=-0.000 rmse=0.153 ancho=0.60 cob=0.950 p5tray=0.94
+nominal       rtd      perturbacion sesgo=+0.000 rmse=0.153 ancho=0.60 cob=0.949 p5tray=0.92
+nominal       ntc      estable      sesgo=+0.003 rmse=0.352 ancho=1.38 cob=0.950 p5tray=0.94
+nominal       ntc      perturbacion sesgo=+0.003 rmse=0.352 ancho=1.38 cob=0.950 p5tray=0.93
+nominal       pared    estable      sesgo=-0.001 rmse=0.202 ancho=0.79 cob=0.950 p5tray=0.94
+nominal       pared    perturbacion sesgo=-0.000 rmse=0.202 ancho=0.79 cob=0.950 p5tray=0.93
+nominal       fusion   estable      sesgo=+0.000 rmse=0.141 ancho=0.55 cob=0.949 p5tray=0.93
+nominal       fusion   perturbacion sesgo=+0.001 rmse=0.141 ancho=0.55 cob=0.948 p5tray=0.92
+nominal       rtd_mm3  estable      sesgo=-0.000 rmse=0.174 ancho=0.36 cob=0.740 p5tray=0.65
+nominal       rtd_mm3  perturbacion sesgo=+0.000 rmse=0.278 ancho=0.36 cob=0.562 p5tray=0.48
+fuga2x_falla  rtd      estable      sesgo=-0.000 rmse=0.153 ancho=0.60 cob=0.950 p5tray=0.94
+fuga2x_falla  rtd      perturbacion sesgo=+0.001 rmse=0.153 ancho=0.60 cob=0.949 p5tray=0.92
+fuga2x_falla  rtd      falla        sesgo=+0.000 rmse=0.154 ancho=0.60 cob=0.948 p5tray=0.93
+fuga2x_falla  ntc      estable      sesgo=+0.003 rmse=0.352 ancho=1.38 cob=0.950 p5tray=0.94
+fuga2x_falla  ntc      perturbacion sesgo=+0.002 rmse=0.352 ancho=1.38 cob=0.950 p5tray=0.93
+fuga2x_falla  ntc      falla        sesgo=+0.002 rmse=0.353 ancho=1.38 cob=0.949 p5tray=0.93
+fuga2x_falla  pared    estable      sesgo=-0.001 rmse=0.202 ancho=0.79 cob=0.950 p5tray=0.94
+fuga2x_falla  pared    perturbacion sesgo=-0.000 rmse=0.202 ancho=0.79 cob=0.950 p5tray=0.93
+fuga2x_falla  pared    falla        sesgo=-0.001 rmse=0.202 ancho=0.79 cob=0.950 p5tray=0.94
+fuga2x_falla  fusion   estable      sesgo=+0.000 rmse=0.141 ancho=0.55 cob=0.949 p5tray=0.94
+fuga2x_falla  fusion   perturbacion sesgo=+0.001 rmse=0.141 ancho=0.55 cob=0.948 p5tray=0.92
+fuga2x_falla  fusion   falla        sesgo=+0.001 rmse=0.142 ancho=0.55 cob=0.947 p5tray=0.93
+fuga2x_falla  rtd_mm3  estable      sesgo=+0.003 rmse=0.190 ancho=0.36 cob=0.660 p5tray=0.57
+fuga2x_falla  rtd_mm3  perturbacion sesgo=-0.000 rmse=0.285 ancho=0.36 cob=0.506 p5tray=0.39
+fuga2x_falla  rtd_mm3  falla        sesgo=-0.013 rmse=0.116 ancho=0.36 cob=0.929 p5tray=0.88
+nominal {'N': 800, 'exc_Tp': 0, 'P_exc': 0.0, 'IC95_P_exc': (0.0, 0.004600484520745439), 'Tp_max_p50': -24.906, 'Tp_max_p95': -24.865, 'Tp_max_p95_ee_boot': 0.002, 'Tp_max_max': -24.803, 'margen_min_a_menos15': 9.803, 't_fuera_Tp_medio_s': 0.0, 'ciclo_trabajo_medio': 0.192, 'Ta_max_p95': -19.044, 'P_Ta_fuera_real': 0.0, 'P_alarma_aire': 0.0, 'IC95_alarma_aire': (0.0, 0.004600484520745439), 't_alarma_aire_medio_s': 0.0, 'P_indeterminado_aire': 0.0, 'falsas_alarmas_producto': 0, 'omisiones_producto': 0}
+nominal_falla {'N': 800, 'exc_Tp': 0, 'P_exc': 0.0, 'IC95_P_exc': (0.0, 0.004600484520745439), 'Tp_max_p50': -23.115, 'Tp_max_p95': -22.664, 'Tp_max_p95_ee_boot': 0.024, 'Tp_max_max': -22.084, 'margen_min_a_menos15': 7.084, 't_fuera_Tp_medio_s': 0.0, 'ciclo_trabajo_medio': 0.185, 'Ta_max_p95': -11.029, 'P_Ta_fuera_real': 0.43, 'P_alarma_aire': 0.405, 'IC95_alarma_aire': (0.3707625408884246, 0.43994017385108264), 't_alarma_aire_medio_s': 349.228, 'P_indeterminado_aire': 0.461, 'falsas_alarmas_producto': 324, 'omisiones_producto': 0, 'rec_Ta_min_p50': 3.667, 'rec_Ta_min_p95': 5.333, 'rec_Tp_min_p50': 342.667, 'rec_Tp_min_p95': 342.667, 'rec_Tp_no_recupera': 799, 'dTp_12h_p50': 0.652, 'dTp_12h_p95': 0.793, 'dTp_falla_p50': 1.841, 'dTp_falla_p95': 2.286}
+fuga2x {'N': 800, 'exc_Tp': 0, 'P_exc': 0.0, 'IC95_P_exc': (0.0, 0.004600484520745439), 'Tp_max_p50': -24.913, 'Tp_max_p95': -24.87, 'Tp_max_p95_ee_boot': 0.003, 'Tp_max_max': -24.818, 'margen_min_a_menos15': 9.818, 't_fuera_Tp_medio_s': 0.0, 'ciclo_trabajo_medio': 0.222, 'Ta_max_p95': -18.956, 'P_Ta_fuera_real': 0.0, 'P_alarma_aire': 0.0, 'IC95_alarma_aire': (0.0, 0.004600484520745439), 't_alarma_aire_medio_s': 0.0, 'P_indeterminado_aire': 0.0, 'falsas_alarmas_producto': 0, 'omisiones_producto': 0}
+fuga2x_falla {'N': 800, 'exc_Tp': 0, 'P_exc': 0.0, 'IC95_P_exc': (0.0, 0.004600484520745439), 'Tp_max_p50': -22.855, 'Tp_max_p95': -22.407, 'Tp_max_p95_ee_boot': 0.02, 'Tp_max_max': -21.79, 'margen_min_a_menos15': 6.79, 't_fuera_Tp_medio_s': 0.0, 'ciclo_trabajo_medio': 0.213, 'Ta_max_p95': -10.268, 'P_Ta_fuera_real': 0.492, 'P_alarma_aire': 0.484, 'IC95_alarma_aire': (0.44861035207050054, 0.519009799639784), 't_alarma_aire_medio_s': 570.233, 'P_indeterminado_aire': 0.566, 'falsas_alarmas_producto': 387, 'omisiones_producto': 0, 'rec_Ta_min_p50': 4.333, 'rec_Ta_min_p95': 6.333, 'rec_Tp_min_p50': nan, 'rec_Tp_min_p95': nan, 'rec_Tp_no_recupera': 800, 'dTp_12h_p50': 0.743, 'dTp_12h_p95': 0.885, 'dTp_falla_p50': 2.102, 'dTp_falla_p95': 2.547}
+nominal [(100, -24.864, 0.004, 0.0, 0.0), (200, -24.863, 0.003, 0.0, 0.0), (400, -24.863, 0.003, 0.0, 0.0), (800, -24.865, 0.002, 0.0, 0.0)]
+nominal_falla [(100, -22.664, 0.059, 0.38, 0.049), (200, -22.661, 0.036, 0.39, 0.034), (400, -22.651, 0.031, 0.42, 0.025), (800, -22.664, 0.023, 0.405, 0.017)]
+fuga2x [(100, -24.868, 0.005, 0.0, 0.0), (200, -24.868, 0.004, 0.0, 0.0), (400, -24.868, 0.004, 0.0, 0.0), (800, -24.87, 0.003, 0.0, 0.0)]
+fuga2x_falla [(100, -22.406, 0.051, 0.46, 0.05), (200, -22.402, 0.037, 0.485, 0.035), (400, -22.378, 0.033, 0.482, 0.025), (800, -22.407, 0.018, 0.484, 0.018)]

@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+resultados/*.pkl
+e3/datos/
+e3/resultados/*.pkl
+.pytest_cache/
