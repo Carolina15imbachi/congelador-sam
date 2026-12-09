@@ -48,7 +48,3 @@ También puede ejecutarse todo con `bash ejecutar_todo.sh` (unos 5 minutos). Los
 - Cada semilla se divide con `SeedSequence.spawn` en flujos independientes: proceso, puertas, instrumento, calibración y ruido. Así los escenarios comparten realizaciones.
 - Calibración: baños a -40, -30, -20 y -10 °C, con 30 lecturas promediadas por baño. Validación en baños a -35, -25 y -15 °C.
 - Los parámetros (incertidumbres del presupuesto, pesos de fusión y criterios) se fijaron con desarrollo antes de ejecutar prueba.
-
-## Uso de IA
-
-El código y el borrador del informe se elaboraron con asistencia de Claude (Anthropic). La autora verificó los resultados, los ejecutó y puede explicar el código.
