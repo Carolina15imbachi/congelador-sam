@@ -1,0 +1,28 @@
+=== dev ===  (RMSE, sesgo, ancho medio, cobertura en °C sobre todas las muestras; cob_est = estable)
+nominal       Aire RTD (ingenuo)     rmse 0.700 sesgo +0.142 ancho 1.080 cob 0.517 cob_est 0.527 meta 1.00 costo 0us fallas 0 alarm(f/i) 0/0 aux(cr 0 om 0 dem [] fals 339) 
+nominal       KF base (3 estados)    rmse 0.619 sesgo +0.326 ancho 0.805 cob 0.410 cob_est 0.405 meta 0.93 costo 49us fallas 0 alarm(f/i) 0/0 aux(cr 0 om 0 dem [] fals 629) NIS 2.11
+nominal       KF aumentado           rmse 0.154 sesgo -0.027 ancho 0.910 cob 1.000 cob_est 1.000 meta 1.00 costo 55us fallas 0 alarm(f/i) 0/0 aux(cr 0 om 0 dem [] fals 0) NIS 2.99
+nominal       PF 200                 rmse 0.314 sesgo -0.121 ancho 0.079 cob 0.077 cob_est 0.077 meta 1.00 costo 195us fallas 0 alarm(f/i) 0/0 aux(cr 0 om 0 dem [] fals 0) Neff 121 rem 1325 deg 1 sdb [0.015 0.017 0.017]
+nominal       PF 1000                rmse 0.167 sesgo +0.074 ancho 0.184 cob 0.449 cob_est 0.446 meta 1.00 costo 389us fallas 0 alarm(f/i) 0/0 aux(cr 0 om 0 dem [] fals 0) Neff 601 rem 1353 deg 0 sdb [0.027 0.027 0.034]
+nominal       PF 5000                rmse 0.185 sesgo -0.041 ancho 0.246 cob 0.399 cob_est 0.403 meta 1.00 costo 1398us fallas 0 alarm(f/i) 0/0 aux(cr 0 om 0 dem [] fals 0) Neff 3005 rem 1361 deg 0 sdb [0.052 0.054 0.047]
+puerta_oculta Aire RTD (ingenuo)     rmse 0.700 sesgo +0.142 ancho 1.080 cob 0.517 cob_est 0.527 meta 1.00 costo 0us fallas 0 alarm(f/i) 0/0 aux(cr 0 om 0 dem [] fals 339) 
+puerta_oculta KF base (3 estados)    rmse 1.111 sesgo +0.883 ancho 1.054 cob 0.163 cob_est 0.166 meta 0.87 costo 48us fallas 0 alarm(f/i) 0/0 aux(cr 0 om 0 dem [] fals 4379) NIS 2.53
+puerta_oculta KF aumentado           rmse 0.138 sesgo -0.018 ancho 0.914 cob 1.000 cob_est 1.000 meta 1.00 costo 54us fallas 0 alarm(f/i) 0/0 aux(cr 0 om 0 dem [] fals 0) NIS 3.36
+puerta_oculta PF 200                 rmse 0.406 sesgo -0.290 ancho 0.074 cob 0.058 cob_est 0.060 meta 1.00 costo 197us fallas 0 alarm(f/i) 0/0 aux(cr 0 om 0 dem [] fals 0) Neff 119 rem 1586 deg 362 sdb [0.024 0.024 0.017]
+puerta_oculta PF 1000                rmse 0.415 sesgo -0.137 ancho 0.149 cob 0.060 cob_est 0.060 meta 1.00 costo 384us fallas 0 alarm(f/i) 0/0 aux(cr 0 om 0 dem [] fals 146) Neff 587 rem 1628 deg 290 sdb [0.024 0.025 0.023]
+puerta_oculta PF 5000                rmse 0.218 sesgo -0.096 ancho 0.185 cob 0.357 cob_est 0.371 meta 1.00 costo 1399us fallas 0 alarm(f/i) 0/0 aux(cr 0 om 0 dem [] fals 0) Neff 2914 rem 1653 deg 257 sdb [0.031 0.036 0.029]
+puerta_oculta PF 1000 + modo puerta  rmse 0.132 sesgo -0.005 ancho 0.144 cob 0.317 cob_est 0.342 meta 1.00 costo 433us fallas 0 alarm(f/i) 0/0 aux(cr 0 om 0 dem [] fals 0) Neff 559 rem 1743 deg 5 sdb [0.03  0.025 0.026]
+perdida       Aire RTD (ingenuo)     rmse 0.717 sesgo +0.148 ancho 1.080 cob 0.515 cob_est 0.527 meta 1.00 costo 0us fallas 0 alarm(f/i) 0/0 aux(cr 0 om 0 dem [] fals 394) 
+perdida       KF base (3 estados)    rmse 1.108 sesgo +0.880 ancho 1.055 cob 0.163 cob_est 0.168 meta 0.87 costo 46us fallas 0 alarm(f/i) 0/0 aux(cr 0 om 0 dem [] fals 4225) NIS 2.54
+perdida       KF aumentado           rmse 0.137 sesgo -0.018 ancho 0.914 cob 1.000 cob_est 1.000 meta 1.00 costo 50us fallas 0 alarm(f/i) 0/0 aux(cr 0 om 0 dem [] fals 0) NIS 3.36
+perdida       PF 200                 rmse 0.410 sesgo -0.296 ancho 0.073 cob 0.075 cob_est 0.079 meta 1.00 costo 191us fallas 0 alarm(f/i) 0/0 aux(cr 0 om 0 dem [] fals 0) Neff 120 rem 1555 deg 357 sdb [0.018 0.016 0.016]
+perdida       PF 1000                rmse 0.421 sesgo -0.127 ancho 0.151 cob 0.061 cob_est 0.061 meta 1.00 costo 390us fallas 0 alarm(f/i) 0/0 aux(cr 0 om 0 dem [] fals 146) Neff 592 rem 1603 deg 290 sdb [0.022 0.02  0.023]
+perdida       PF 5000                rmse 0.213 sesgo -0.107 ancho 0.196 cob 0.344 cob_est 0.358 meta 1.00 costo 1383us fallas 0 alarm(f/i) 0/0 aux(cr 0 om 0 dem [] fals 0) Neff 2938 rem 1629 deg 258 sdb [0.029 0.031 0.031]
+perdida       PF 1000 + modo puerta  rmse 0.144 sesgo -0.026 ancho 0.140 cob 0.339 cob_est 0.355 meta 1.00 costo 438us fallas 0 alarm(f/i) 0/0 aux(cr 0 om 0 dem [] fals 0) Neff 564 rem 1717 deg 5 sdb [0.025 0.029 0.029]
+falla         Aire RTD (ingenuo)     rmse 2.455 sesgo +0.445 ancho 1.080 cob 0.300 cob_est 0.367 meta 1.00 costo 0us fallas 0 alarm(f/i) 14/45 aux(cr 5 om 0 dem [] fals 2156) 
+falla         KF base (3 estados)    rmse 1.109 sesgo +0.882 ancho 1.054 cob 0.160 cob_est 0.169 meta 0.87 costo 47us fallas 0 alarm(f/i) 0/0 aux(cr 5 om 0 dem [110.0] fals 4574) NIS 2.50
+falla         KF aumentado           rmse 0.147 sesgo -0.009 ancho 0.914 cob 1.000 cob_est 1.000 meta 1.00 costo 51us fallas 0 alarm(f/i) 0/0 aux(cr 5 om 0 dem [2100.0, 1660.0, 870.0, 1180.0, 1240.0] fals 0) NIS 3.33
+falla         PF 200                 rmse 0.386 sesgo -0.266 ancho 0.071 cob 0.083 cob_est 0.079 meta 1.00 costo 190us fallas 0 alarm(f/i) 0/0 aux(cr 5 om 0 dem [2160.0, 1540.0, 30.0, 940.0] fals 41) Neff 119 rem 1576 deg 351 sdb [0.022 0.019 0.019]
+falla         PF 1000                rmse 0.417 sesgo -0.100 ancho 0.149 cob 0.060 cob_est 0.072 meta 1.00 costo 387us fallas 0 alarm(f/i) 0/0 aux(cr 5 om 0 dem [1100.0, 1210.0, 1350.0, 780.0] fals 1211) Neff 587 rem 1625 deg 289 sdb [0.028 0.024 0.025]
+falla         PF 5000                rmse 0.212 sesgo -0.083 ancho 0.187 cob 0.348 cob_est 0.386 meta 1.00 costo 1384us fallas 0 alarm(f/i) 0/0 aux(cr 5 om 0 dem [1830.0, 630.0, 430.0] fals 65) Neff 2913 rem 1653 deg 249 sdb [0.03  0.031 0.033]
+falla         PF 1000 + modo puerta  rmse 0.167 sesgo +0.013 ancho 0.142 cob 0.186 cob_est 0.203 meta 1.00 costo 432us fallas 0 alarm(f/i) 0/0 aux(cr 5 om 0 dem [920.0, 130.0, 590.0] fals 801) Neff 559 rem 1739 deg 5 sdb [0.024 0.027 0.028]
